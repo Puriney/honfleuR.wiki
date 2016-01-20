@@ -1,1 +1,1 @@
-Welcome to the seurat2 wiki!
+Welcome to the `honfleuR` wiki!
